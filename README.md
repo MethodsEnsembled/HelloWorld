@@ -4,6 +4,8 @@ A small portal of mobile-first web games. No build step — open `index.html`.
 
 ## Games
 
+- **Power Shift** (`power-shift.html`) — a 3×4 practice board plus 50 selectable sliding puzzles up to 7×8. Merge equal numbers, brake on orange dots and reach 2⁴³. Swipe, tap or use arrows. H gives a shortest-path hint and Z undoes a move.
+
 - **Tutu’s Snow Day** (`snow-day.html`) — an ice puzzle for ages 6–8. Swipe, tap or use arrow keys to slide until a tree or the pond edge stops you. Rescue chicks on 24 ponds with heart stops and paired tunnels. A shortest-path solver powers hints and three-star goals. Undo, retry and play without a timer. Best scores stay in the browser. Bundled Nunito font by the Nunito Project Authors ([OFL](assets/snow/OFL.txt)).
 
 - **Tutu's Bunny Friends** (`tutu-bunny-match.html`) — a color-matching game made for a 4-year-old. Help little Tutu collect her bunny friends: pick the day's bunny color (pink, blue, yellow, lavender, mint, peach, plus rainbow and sparkle specials) and tap all the bunnies that match to bring them into the basket. Every match lights up with confetti and a star; no penalties, just encouragement, as boards grow from 6 to 20 bunnies across gentle levels. Icons generated with Grok Imagine.
